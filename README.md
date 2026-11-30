@@ -27,31 +27,69 @@ Currently exploring the depths of LLM engineering, agentic workflows, and the in
 
 ## 🧰 Technical Skills
 
-**Generative AI & LLM Engineering**
+### 🤖 Generative AI & LLM Engineering
 
-`LLM Fundamentals` `Prompt Engineering` `LangChain` `LangGraph` `Hugging Face` `Transformers` `RAG` `Embeddings` `Vector Search` `AI Agents` `MCP` `Function Calling` `Structured Outputs`
+![LLM](https://img.shields.io/badge/LLM-Fundamentals-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-8A2BE2?style=for-the-badge&logo=probot&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-00897B?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-Vector_Representations-6A5ACD?style=for-the-badge)
+![Vector Search](https://img.shields.io/badge/Vector_Search-Semantic_Search-0077B5?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI-Agents-7B61FF?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-444444?style=for-the-badge)
+![Function Calling](https://img.shields.io/badge/Function-Calling-008080?style=for-the-badge)
+![Structured Outputs](https://img.shields.io/badge/Structured-Outputs-4169E1?style=for-the-badge)
 
-**Backend Engineering**
+### ⚙️ Backend Engineering
 
-`Python` `FastAPI` `JavaScript` `REST APIs` `SQLAlchemy` `Pydantic` `Async Programming` `Celery`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![REST API](https://img.shields.io/badge/REST-APIs-02569B?style=for-the-badge)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Async Programming](https://img.shields.io/badge/Async-Programming-6C63FF?style=for-the-badge)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
 
-**Frontend Engineering**
+### 🎨 Frontend Engineering
 
-`React.js` `Next.js` `JavaScript` `Tailwind CSS` `Responsive Design` `API Integration`
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive-Web_Design-4A90E2?style=for-the-badge)
+![API Integration](https://img.shields.io/badge/API-Integration-009688?style=for-the-badge)
 
-**Databases & Vector Storage**
+### 🗄️ Databases & Vector Storage
 
-`PostgreSQL` `MySQL` `MongoDB` `Redis` `PGVector` `Pinecone`
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![PGVector](https://img.shields.io/badge/PGVector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
 
-**Cloud & DevOps**
+### ☁️ Cloud & DevOps
 
-`Docker` `Linux` `Ubuntu` `AWS EC2` `AWS S3` `GPU Inference` `Cloud Deployment` `CI/CD`
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![GPU Inference](https://img.shields.io/badge/GPU-Inference-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Cloud Deployment](https://img.shields.io/badge/Cloud-Deployment-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-Automation-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-**Testing & Developer Tools**
+### 🧪 Testing & Developer Tools
 
-`Git` `GitHub` `Pytest` `Automated Testing` `SeleniumBase`
-
----
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Automated Testing](https://img.shields.io/badge/Automated-Testing-2E8B57?style=for-the-badge)
+![SeleniumBase](https://img.shields.io/badge/SeleniumBase-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
 ## 💼 Professional Experience
 
